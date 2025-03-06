@@ -14,3 +14,5 @@ to get your files
 4. Run HOST=0.0.0.0 npm start to deploy your webpage
 
 https://youtu.be/2NdY1Zhna4o
+
+![image](https://github.com/user-attachments/assets/5478bb7a-c9d1-4851-8ffc-bcbfd85d036e)
