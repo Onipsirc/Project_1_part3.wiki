@@ -22,6 +22,16 @@ https://youtu.be/2NdY1Zhna4o
 Direct Hosted on AWS S3
 http://project1part3-634653454.s3-website-us-east-1.amazonaws.com/
 
+1. In properties, enable static website hosting
+![image](https://github.com/user-attachments/assets/e0f416a5-0193-4fe5-86a8-6c6e190a0d06)
+
+2. Create a json bucket policy
+![image](https://github.com/user-attachments/assets/a6417da5-4f2e-4923-8d52-4e29431ed1b2)
+
+3. Turn off block public access
+![image](https://github.com/user-attachments/assets/5a25523e-9d9f-431e-b317-4b3f34408e66)
+
+4. View website via generated endpoint
 ![image](https://github.com/user-attachments/assets/78f8a08b-545f-4249-9f08-b9ffd9169b66)
 
 
