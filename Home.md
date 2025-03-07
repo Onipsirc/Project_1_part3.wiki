@@ -16,3 +16,12 @@ to get your files
 https://youtu.be/2NdY1Zhna4o
 
 ![image](https://github.com/user-attachments/assets/5478bb7a-c9d1-4851-8ffc-bcbfd85d036e)
+
+--------------------------------------------------------------------------------
+
+Direct Hosted on AWS S3
+http://project1part3-634653454.s3-website-us-east-1.amazonaws.com/
+
+![image](https://github.com/user-attachments/assets/78f8a08b-545f-4249-9f08-b9ffd9169b66)
+
+
