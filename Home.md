@@ -17,6 +17,9 @@ http://project1part3-634653454.s3-website-us-east-1.amazonaws.com/
 
 
 ------------------------------------------------
+
+Alternate Method
+
 1. Create Amazon S3 Bucket
 ![image](https://github.com/user-attachments/assets/c2854343-1ac7-458e-8fb0-ddcd0aa4ce94)
 
